@@ -1,0 +1,13 @@
+{
+	"luci-app-sumpanel": {
+		"description": "综合面板",
+		"read": {
+			"ubus": {
+				"appflow": [ "apps", "status" ],
+				"luci.fan": [ "getStatus" ],
+				"luci.ddns": [ "get_services_status" ]
+			}
+		},
+		"write": {}
+	}
+}

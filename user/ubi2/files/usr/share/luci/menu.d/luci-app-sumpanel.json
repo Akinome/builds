@@ -1,0 +1,13 @@
+{
+	"admin/status/sumpanel": {
+		"title": "综合面板",
+		"order": 5,
+		"action": {
+			"type": "view",
+			"path": "sumpanel/overview"
+		},
+		"depends": {
+			"acl": [ "luci-app-sumpanel" ]
+		}
+	}
+}
